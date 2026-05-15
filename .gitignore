@@ -1,0 +1,18 @@
+# Secrets
+.env
+.env.local
+
+# Source materials (kept locally, not on the web)
+Portfolio Images/
+KamyaKansra_Portfolio-2026.pdf
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Tooling
+.claude/
+.vscode/
+node_modules/
